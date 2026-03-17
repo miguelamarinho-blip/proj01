@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Lógica com JavaScript</title>
+</head>
+<body>
+
+<script>
+    // Código JavaScript aqui
+    let numUm;
+    let numDois;
+    let soma;
+
+    numUm = Number(prompt("Insira o primeiro número"));
+    // A função Number converte o que o JS interpreta como  string  em número
+    // Caso contrário é impossível realizar operação matemáticas
+
+    numDois = Number(prompt("Insira o segundo número"));
+
+    soma = numUm + numDois;
+
+    alert(`A soma dos dois números é ${soma.toFixed(2)}`)
+    // toFixed() é um método de número usado para:
+    // Definir a quantidade de casas decimais
+    // Formatar o número para exibição
+    // IMPORTANTE, ele NÃO converte texto em número
+    // IMPORTANTE, ele RETORNA uma string
+</script>
+
+</body>
+</html>
